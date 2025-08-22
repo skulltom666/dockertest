@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+    <h1>Formulario login</h1>
+    <form onsubmit="return validarFormulario()">
+        Usuario: <input type="text" id="usuario"><br>
+        Contrasena: <input type="password" id="clave"><br>
+        <input type="submit" value="Ingresar">
+    </form>
+
+    <script>
+        function validarFormulario() {
+            let usuario = document.getElementById("usuario").value;
+            if (usuario === "") {
+                alert("El campo usuario no puede estar vacío.");
+                return false;
+            }
+            return true
+        }
+    </script>
+</body>
+</html>
